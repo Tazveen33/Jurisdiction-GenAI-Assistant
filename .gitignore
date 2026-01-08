@@ -1,0 +1,15 @@
+# Ignore Virtual Environment
+genai_env/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Environment Variables (API KEYS!)
+.env
+
+# Ignore Local Databases (Can be rebuilt or are sensitive)
+users.db
+vector_db/
+
+# Ignore Mac System files
+.DS_Store
